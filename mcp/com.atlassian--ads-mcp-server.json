@@ -1,0 +1,13 @@
+{
+  "serverId": "com.atlassian/ads-mcp-server",
+  "date": "2026-12-21",
+  "metadata": {
+    "name": "Atlassian Design System MCP Server",
+    "description": "Official Atlassian Design System (ADS) MCP server: lookup of ADS design tokens, icons, components and primitives, and accessibility guidance for building UIs that match the Atlassian style. Public, no authentication required."
+  },
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.atlassian.com/v1/ads/public/mcp"
+  }
+}
