@@ -1,8 +1,22 @@
 {
   "skillId": "io.github.atlassian-twg-cli",
-  "date": "2026-08-11",
+  "date": "2026-12-21",
   "source": {
     "url": "https://github.com/atlassian/twg-cli.git",
-    "path": "skills/*"
+    "path": [
+      "skills/twg",
+      "skills/twg-agentic-search",
+      "skills/twg-artifacts",
+      "skills/twg-code-review",
+      "skills/twg-confluence",
+      "skills/twg-context-discovery",
+      "skills/twg-engineering-work",
+      "skills/twg-jira",
+      "skills/twg-jira-resolve-merged-work",
+      "skills/twg-operational-health",
+      "skills/twg-responsibility-routing",
+      "skills/twg-space-creation",
+      "skills/twg-status-rollups"
+    ]
   }
 }

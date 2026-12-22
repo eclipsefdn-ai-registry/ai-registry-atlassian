@@ -1,0 +1,13 @@
+{
+  "serverId": "com.atlassian/forge-mcp-server",
+  "date": "2026-12-21",
+  "metadata": {
+    "name": "Forge MCP Server",
+    "description": "Atlassian's remote MCP server giving coding agents authoritative Forge and Atlassian Cloud developer knowledge (Forge APIs, modules, manifest and platform guidance). Serves public information only; no authentication required."
+  },
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.atlassian.com/v1/forge/mcp"
+  }
+}
